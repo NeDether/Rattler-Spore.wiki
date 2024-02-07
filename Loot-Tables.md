@@ -23,6 +23,7 @@ The graph above demonstrates how each basic material can be attained. Looking at
 * Verdant Planets - Carbon
 
 ***
+## Tier-1 Materials
 
 The second graph is the rarity of each metal that a planet will spawn with.
 
@@ -32,6 +33,7 @@ The second graph is the rarity of each metal that a planet will spawn with.
 * 2/15 (14%) - Latticine
 
 ***
+## Tier-2 Materials
 
 * 16/36 - Crude Oil
 * 7/36 - Lithium
@@ -42,6 +44,8 @@ The second graph is the rarity of each metal that a planet will spawn with.
 * 1/36 - Obsidian
 
 ***
+## Tier-3 Materials
+
 
 * 1/5 (20%) - Uranium
 * 1/5 (20%) - Nvidium
