@@ -28,6 +28,23 @@ The second graph is the rarity of each metal that a planet will spawn with.
 
 * 5/15 (33%) - Copper
 * 5/15 (33%) - Titanium
-* 3/15 (20%) - Gold
+* 3/15 (20%) - Aurum
 * 2/15 (14%) - Latticine
 
+***
+
+* 16/36 - Crude Oil
+* 7/36 - Lithium
+* 6/36 - Cobalt
+* 3/36 - Serenedite
+* 2/36 - Quartz
+* 1/36 - Amethyst
+* 1/36 - Obsidian
+
+***
+
+* 1/5 (20%) - Uranium
+* 1/5 (20%) - Nvidium
+* 1/5 (20%) - Diamond
+* 1/5 (20%) - Zurg Mote
+* 1/5 (20%) - Fleshy Mass
