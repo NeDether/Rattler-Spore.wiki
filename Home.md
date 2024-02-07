@@ -1,4 +1,4 @@
-# Rattler-Industry
+# RattlerSPORE
 <p align="center">
 <img src="https://github.com/NeDether/Rattler-Industry/assets/117329895/b5fe7d74-7875-4e5c-b868-a1e03b1e7849.png" width=15% height=15%>
 </p>
